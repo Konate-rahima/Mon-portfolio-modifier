@@ -1,0 +1,32 @@
+nav{
+    background-color:darkgray ;
+    padding:1%;
+}
+
+a{
+    display: inline;
+    margin-right:15cap;
+    text-decoration:none;
+    color: black;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+    color:black;
+    background-color: dimgray;
+}
+
+.presentation{
+    margin-left: 40px;
+    flex-direction: column;  
+}
+
+.presentation label{
+    display: inline-block;
+    width: 80px;
+    font-weight:400;
+    
+
+
+}
+
+

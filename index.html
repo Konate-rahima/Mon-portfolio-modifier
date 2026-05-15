@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon Portfolio</title>
-</head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <body>
     <!--navbar-->
 
     <header>
-
          <nav>
             <ul class="nav_items" id="nav_links">
              <a href="#home">home</a>
@@ -33,6 +35,7 @@
     <section id="About">
             <h4> Qui suis-je </h4>
             <p>Je suis une etudiante de 3eme années qui apprend l'informatique et qui ne se debrouille pas mal</p>
+    <div class="presentation">
         <form>
             <label for="non">Nom</label>
             <input type="text" value="KONATE">
@@ -49,6 +52,7 @@
              <label for="niveau">Niveaau</label>
              <input type="text" value="BACHELOR 3">
         </form>
+    </div>    
     </section>
 
     <!--Work-->
@@ -56,6 +60,7 @@
     <section id="Work">
         <h4>MON TRAVAIL</h4>
         <p>Mon travail consiste a creer des pages web ou application mobile je fais dans plusieurs langages</p>
+        <div class="travail">
         <ul>
             <li>Projet html</li>
             <li>Projet css</li>
@@ -67,6 +72,7 @@
 
     <!--Insertion d'audio-->
     <video src="video.mp4" controls></video>
+         </div>
     </section>
 
     <!--Resume-->
@@ -74,6 +80,7 @@
     <section id="Resume">
         <h4>MA FORMATION</h4>
         <p>Un parcours ordinaire et assez simple mais remplie d'épreuve</p>
+        <div class="info">
 
         <form action="">
             <ul>
@@ -82,6 +89,7 @@
                  <li> Une formation a Gomycode</li>
            </ul>
         </form>
+        </div>
     </section>
 
     <!--contact-->
@@ -89,7 +97,7 @@
     <section id="contact">
         <h4>VOS COORDONNEES</h4>
         <p>Vous pouvez laisser vos COORDONNEES si vous voulez plus d'information ou si vous avez besoin de nos services</p>
-           
+           <div class="contact">
         <form>
             <label for="contact">Contact</label>
             <input type="text" id="contact" placeholder="Entrer votre Contact">
@@ -100,6 +108,7 @@
             <label for="message">Message </label>
             <input type="text" id="message" placeholder="Entrer votre message de preoccupation">
         </form>
+        </div>
 
         <br><br>
 
