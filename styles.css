@@ -1,32 +1,95 @@
-nav{
-    background-color:darkgray ;
-    padding:1%;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-a{
-    display: inline;
-    margin-right:15cap;
-    text-decoration:none;
-    color: black;
-}
 body{
-    font-family: 'Roboto', sans-serif;
-    color:black;
-    background-color: dimgray;
+    font-family:'Roboto', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color:#e5e7eb;
 }
 
-.presentation{
-    margin-left: 40px;
-    flex-direction: column;  
+/* NAVBAR */
+header{
+    background: rgba(15, 23, 42, 0.9);
+    position: sticky;
+    top: 0;
+    padding:20px;
+    text-align:center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
-.presentation label{
-    display: inline-block;
-    width: 80px;
-    font-weight:400;
-    
-
-
+.navbar{
+    list-style:none;
 }
 
+.navbar li{
+    display:inline-block;
+    margin:0 15px;
+}
 
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+    padding:6px 10px;
+    border-radius:6px;
+}
+
+.navbar a:hover{
+    background:#facc15;
+    color:#0f172a;
+}
+
+/* SECTIONS */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* TITRES */
+h1{
+    color:#facc15;
+    font-size:40px;
+}
+
+h4{
+    color:#facc15;
+    margin-bottom:20px;
+}
+
+/* CARTES */
+.card{
+    background: rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:12px;
+    max-width:600px;
+    margin:auto;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* INPUTS */
+input{
+    display:block;
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+}
+
+/* BUTTON */
+button{
+    background:#facc15;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:white;
+}
